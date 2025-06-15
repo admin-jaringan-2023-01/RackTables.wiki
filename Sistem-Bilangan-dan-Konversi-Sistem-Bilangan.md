@@ -18,9 +18,12 @@ graph TD
 #### **2. Sistem Bilangan Desimal (Basis 10)**  
 - **Simbol**: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9  
 - **Nilai Tempat**:  
-  - Setiap digit memiliki bobot \(10^n\)  
-  - Contoh: \(10932_{(10)} = 1 \times 10^4 + 0 \times 10^3 + 9 \times 10^2 + 3 \times 10^1 + 2 \times 10^0\)  
+  - Setiap digit memiliki bobot $(10^n\)$
+  - Contoh: 
 
+```math
+$$ (10932_{(10)} = 1 \times 10^4 + 0 \times 10^3 + 9 \times 10^2 + 3 \times 10^1 + 2 \times 10^0)$$
+```
 **Diagram Nilai Tempat**:  
 ```
 | Ribuan (10³) | Ratusan (10²) | Puluhan (10¹) | Satuan (10⁰) |
@@ -32,15 +35,11 @@ graph TD
 
 #### **3. Sistem Bilangan Biner (Basis 2)**  
 - **Simbol**: 0, 1  
-- **Nilai Tempat**: Setiap bit memiliki bobot \(2^n\)  
+- **Nilai Tempat**: Setiap bit memiliki bobot $\(2^n\)$  
 - **Contoh**:  
-  \(10101_{(2)} = 1 \times 2^4 + 0 \times 2^3 + 1 \times 2^2 + 0 \times 2^1 + 1 \times 2^0 = 21_{(10)}\)  
-
-**Keunggulan dalam Komputasi** ([CircuitVerse](https://learn.circuitverse.org/docs/binary-representation/)):  
-- **Stabilitas Sinyal**: Hanya dua keadaan (0V = 0, 5V = 1) mengurangi noise.  
-- **Operasi Logika**: Gerbang AND/OR/XOR diimplementasikan secara efisien.  
-- **Kepadatan Penyimpanan**: 1 bit = 1 sel memori dalam RAM/SSD.  
-
+```math
+ $$ (10101_{(2)} = 1 \times 2^4 + 0 \times 2^3 + 1 \times 2^2 + 0 \times 2^1 + 1 \times 2^0 = 21_{(10)})  $$
+```
 **Diagram Konversi Desimal → Biner**:  
 ```mermaid
 flowchart TB
@@ -52,7 +51,7 @@ flowchart TB
 ```
 
 **Contoh Konversi**:  
-\(83_{(10)}\) ke biner:  
+$\(83_{(10)})$ ke biner:  
 ```
 83 ÷ 2 = 41 sisa 1 ↑
 41 ÷ 2 = 20 sisa 1 ↑
@@ -67,28 +66,32 @@ flowchart TB
 
 #### **4. Sistem Bilangan Oktal (Basis 8)**  
 - **Simbol**: 0, 1, 2, 3, 4, 5, 6, 7  
-- **Nilai Tempat**: Bobot \(8^n\)  
+- **Nilai Tempat**: Bobot $\(8^n)$  
 - **Contoh**:  
-  \(3174_{(8)} = 3 \times 8^3 + 1 \times 8^2 + 7 \times 8^1 + 4 \times 8^0 = 1660_{(10)}\)  
-
+```math
+$$ (3174_{(8)} = 3 \times 8^3 + 1 \times 8^2 + 7 \times 8^1 + 4 \times 8^0 = 1660_{(10)}) $$
+```
 **Hubungan dengan Biner**:  
-Setiap digit oktal ≡ 3 bit biner (karena \(2^3 = 8\)).  
+Setiap digit oktal ≡ 3 bit biner (karena $\(2^3 = 8)$ ).  
 **Konversi Cepat**:  
-\(4327_{(8)} = \underbrace{4}_{100} \underbrace{3}_{011} \underbrace{2}_{010} \underbrace{7}_{111} = 100011010111_2\)  
-
+```math
+$$ (4327_{(8)} = \underbrace{4}_{100} \underbrace{3}_{011} \underbrace{2}_{010} \underbrace{7}_{111} = 100011010111_2) $$
+```
 ---
 
 #### **5. Sistem Bilangan Heksadesimal (Basis 16)**  
-- **Simbol**: 0-9, A(10), B(11), C(12), D(13), E(14), F(15)  
-- **Nilai Tempat**: Bobot \(16^n\)  
-- **Contoh**:  
-  \(2AF3_{(16)} = 2 \times 16^3 + 10 \times 16^2 + 15 \times 16^1 + 3 \times 16^0 = 10995_{(10)}\)  
-
+- **Simbol**: $\ 0-9, A(10), B(11), C(12), D(13), E(14), F(15)  $
+- **Nilai Tempat**: Bobot $\(16^n) $ 
+- **Contoh**: 
+ ```math
+  $$ (2AF3_{(16)} = 2 \times 16^3 + 10 \times 16^2 + 15 \times 16^1 + 3 \times 16^0 = 10995_{(10)}) $$ 
+```
 **Hubungan dengan Biner**:  
-Setiap digit heksadesimal ≡ 4 bit biner (karena \(2^4 = 16\)).  
+Setiap digit heksadesimal ≡ 4 bit biner (karena $\(2^4 = 16)$ ).  
 **Konversi Cepat**:  
-\(B3C9_{(16)} = \underbrace{B}_{1011} \underbrace{3}_{0011} \underbrace{C}_{1100} \underbrace{9}_{1001} = 1011001111001001_2\)  
-
+```math
+$$ (B3C9_{(16)} = \underbrace{B}_{1011} \underbrace{3}_{0011} \underbrace{C}_{1100} \underbrace{9}_{1001} = 1011001111001001_2) $$ 
+```
 ---
 
 #### **6. Konversi Antar Basis**  
@@ -99,7 +102,7 @@ Setiap digit heksadesimal ≡ 4 bit biner (karena \(2^4 = 16\)).
   3. Ulangi dengan hasil bagi sampai hasil bagi = 0.  
   4. Susun sisa dari **bawah ke atas**.  
 
-**Contoh**: \(1059_{(10)}\) ke oktal:  
+**Contoh**: $\(1059_{(10)})$ ke oktal:  
 ```
 1059 ÷ 8 = 132 sisa 3 ↑
 132  ÷ 8 = 16  sisa 4 ↑
@@ -108,9 +111,11 @@ Setiap digit heksadesimal ≡ 4 bit biner (karena \(2^4 = 16\)).
 ```
 
 ##### **6.2. Basis Lain → Desimal (Metode Ekspansi)**  
-- **Rumus**: \(\sum (\text{digit} \times \text{basis}^{\text{posisi}})\)  
-- **Contoh**: \(10101010_2 = 1 \times 2^7 + 0 \times 2^6 + \cdots + 0 \times 2^0 = 170_{(10)}\)  
-
+- **Rumus**: $\(\sum (\text{digit} \times \text{basis}^{\text{posisi}}))  $
+- **Contoh**: 
+```math
+$$ (10101010_2 = 1 \times 2^7 + 0 \times 2^6 + \cdots + 0 \times 2^0 = 170_{(10)})  $$
+```
 ##### **6.3. Biner ⇄ Oktal/Heksadesimal**  
 ```mermaid
 graph LR
@@ -122,8 +127,9 @@ graph LR
 
 **Contoh**:  
 - Biner → Heksadesimal:  
-  \(1101111100101110_2 = \underbrace{1101}_{D} \underbrace{1111}_{F} \underbrace{0010}_{2} \underbrace{1110}_{E} = \text{DF2E}_{16}\)  
-
+```math
+  $$ (1101111100101110_2 = \underbrace{1101}_{D} \underbrace{1111}_{F} \underbrace{0010}_{2} \underbrace{1110}_{E} = \text{DF2E}_{16})  $$
+```
 ---
 
 #### **7. Bilangan Pecahan**  
@@ -133,7 +139,7 @@ graph LR
   2. Catat bagian integer (0 atau 1).  
   3. Ulangi dengan bagian pecahan hasil kali sampai pecahan = 0 atau mencapai presisi.  
 
-**Contoh**: \(0.4375_{(10)}\) ke biner:  
+**Contoh**: $\(0.4375_{(10)})$ ke biner:  
 ```
 0.4375 × 2 = 0.875 → integer 0
 0.875  × 2 = 1.75  → integer 1
@@ -142,10 +148,11 @@ graph LR
 ```
 
 ##### **7.2. Biner Pecahan → Desimal**  
-- **Rumus**: \(\sum (\text{bit} \times 2^{-\text{posisi}})\)  
+- **Rumus**: $\(\sum (\text{bit} \times 2^{-\text{posisi}}))  $
 - **Contoh**:  
-  \(0.101_2 = 1 \times 2^{-1} + 0 \times 2^{-2} + 1 \times 2^{-3} = 0.5 + 0 + 0.125 = 0.625_{(10)}\)  
-
+```math
+  $$ (0.101_2 = 1 \times 2^{-1} + 0 \times 2^{-2} + 1 \times 2^{-3} = 0.5 + 0 + 0.125 = 0.625_{(10)}) $$  
+```
 **Diagram Proses**:  
 ```mermaid
 flowchart LR
@@ -164,8 +171,8 @@ flowchart LR
   - 0 = positif  
   - 1 = negatif  
 - **Range Nilai 8-bit**:  
-  - Positif: \(0\) hingga \(2^{7}-1 = 127\)  
-  - Negatif: \(-1\) hingga \(-2^7 = -128\)  
+  - Positif: $\(0\) hingga \(2^{7}-1 = 127)  $
+  - Negatif: $\(-1\) hingga \(-2^7 = -128)$
 
 ##### **8.2. Konversi Desimal → Two's Complement**  
 1. Untuk bilangan positif: konversi langsung ke biner.  
@@ -174,7 +181,7 @@ flowchart LR
    b. Inversi semua bit (0 jadi 1, 1 jadi 0).  
    c. Tambahkan 1.  
 
-**Contoh**: \(-9_{(10)}\) dalam 8-bit:  
+**Contoh**: $\(-9_{(10)})$ dalam 8-bit:  
 ```
 Nilai absolut: 9 = 00001001₂
 Inversi: 11110110
@@ -204,16 +211,22 @@ graph LR
 #### **9. Representasi Kode (Code Forms)**  
 ##### **9.1. BCD (Binary-Coded Decimal)**  
 - Setiap digit desimal diwakili 4 bit biner.  
-- **Contoh**: \(317_{(10)} = \underbrace{3}_{0011} \underbrace{1}_{0001} \underbrace{7}_{0111} = 001100010111_{\text{BCD}}\)  
-
+- **Contoh**: 
+```math
+$$ (317_{(10)} = \underbrace{3}_{0011} \underbrace{1}_{0001} \underbrace{7}_{0111} = 001100010111_{\text{BCD}})  $$
+```
 ##### **9.2. BCO (Binary-Coded Octal)**  
 - Setiap digit oktal diwakili 3 bit biner.  
-- **Contoh**: \(634_{(8)} = \underbrace{6}_{110} \underbrace{3}_{011} \underbrace{4}_{100} = 110011100_{\text{BCO}}\)  
-
+- **Contoh**: 
+```math
+$$(634_{(8)} = \underbrace{6}_{110} \underbrace{3}_{011} \underbrace{4}_{100} = 110011100_{\text{BCO}})  $$
+```
 ##### **9.3. BCH (Binary-Coded Hexadecimal)**  
 - Setiap digit heksadesimal diwakili 4 bit biner.  
-- **Contoh**: \(31AF_{(16)} = \underbrace{3}_{0011} \underbrace{1}_{0001} \underbrace{A}_{1010} \underbrace{F}_{1111} = 0011000110101111_{\text{BCH}}\)  
-
+- **Contoh**: 
+```math
+$$ (31AF_{(16)} = \underbrace{3}_{0011} \underbrace{1}_{0001} \underbrace{A}_{1010} \underbrace{F}_{1111} = 0011000110101111_{\text{BCH}})  $$
+```
 **Diagram Konversi Heksadesimal → Biner via BCH**:  
 ```mermaid
 flowchart TB
@@ -227,8 +240,8 @@ flowchart TB
 #### **10. ASCII Code**  
 - Standar pengkodean karakter (huruf, angka, simbol) menggunakan 7/8 bit.  
 - **Contoh**:  
-  - 'A' = \(65_{(10)} = 1000001_2\)  
-  - '0' = \(48_{(10)} = 0110000_2\)  
+  - $\ 'A' = \(65_{(10)} = 1000001_2) $ 
+  - $\'0' = \(48_{(10)} = 0110000_2)  $
 
 **Tabel ASCII Singkat**:  
 | Karakter | Kode Biner | Heksadesimal |
@@ -260,29 +273,29 @@ sequenceDiagram
 ---
 
 #### **12. Studi Kasus: Konversi Kompleks**  
-**Soal**: Konversi \(4B2.1A6_{16}\) ke biner, oktal, dan desimal.  
+**Soal**: Konversi $\(4B2.1A6_{16})$ ke biner, oktal, dan desimal.  
 
 **Solusi**:  
 1. **Heksadesimal → Biner (via BCH)**:  
-   \(4_{16} = 0100\), \(B_{16} = 1011\), \(2_{16} = 0010\), \(1_{16} = 0001\), \(A_{16} = 1010\), \(6_{16} = 0110\)  
-   → \(0100  1011  0010.0001  1010  0110_2\)  
+   $\(4_{16} = 0100\), \(B_{16} = 1011)$ , $\(2_{16} = 0010)$, $\(1_{16} = 0001)$, $\(A_{16} = 1010)$, $\(6_{16} = 0110)$  
+   → $\(0100  1011  0010.0001  1010  0110_2)$  
 
 2. **Biner → Oktal (via BCO)**:  
-   Kelompok 3 bit: \(010 \ 010 \ 110 \ 010.000 \ 110 \ 100 \ 110\)  
-   → \(2 \ 2 \ 6 \ 2.0 \ 6 \ 4 \ 6_8 = 2262.0646_8\)  
+   Kelompok 3 bit: $\(010 \ 010 \ 110 \ 010.000 \ 110 \ 100 \ 110) $ 
+   → $\(2 \ 2 \ 6 \ 2.0 \ 6 \ 4 \ 6_8 = 2262.0646_8) $ 
 
 3. **Oktal → Desimal**:  
-   \(2262.0646_8 = 2 \times 8^3 + \cdots + 6 \times 8^{-4} = 1202.103_{(10)}\)  
+   $\(2262.0646_8 = 2 \times 8^3 + \cdots + 6 \times 8^{-4} = 1202.103_{(10)})v$  
 
 ---
 
 #### **13. Latihan Praktis**  
-1. Konversi \(11001100_2\) ke desimal.  
-   **Jawab**: \(204_{(10)}\)  
-2. Representasi two's complement dari \(-120_{(10)}\) dalam 8-bit.  
-   **Jawab**: \(10001000_2\)  
-3. Konversi \(0.65625_{(10)}\) ke biner pecahan.  
-   **Jawab**: \(0.10101_2\)  
+1. Konversi $\(11001100_2) ke desimal.  
+   **Jawab**: $\(204_{(10)})$  
+2. Representasi two's complement dari $\(-120_{(10)})$ dalam 8-bit.  
+   **Jawab**: $\(10001000_2)$  
+3. Konversi $\(0.65625_{(10)})$ ke biner pecahan.  
+   **Jawab**: $\(0.10101_2)$  
 
 ---
 

@@ -202,15 +202,6 @@ Q ──┤ 1 ├○─┘   │
 | 1 | 1 | 0 | 1 | 1 | 1 |  
 | 1 | 1 | 1 | 0 | 1 | 1 |  
 
-**Optimisasi Menggunakan Peta Karnaugh**:  
-```
-      QR
-      00 01 11 10
-   P0 | 0  0  0  0
-    1 | 1  0  1  1
-```
-**Hasil Minimisasi**: P ∧ (¬Q ∨ ¬R)  
-
 ---
 
 #### **7. Aplikasi Sirkuit Digital**  

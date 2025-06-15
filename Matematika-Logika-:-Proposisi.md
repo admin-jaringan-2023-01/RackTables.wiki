@@ -391,6 +391,7 @@ GND ────┼────┤
 2. Harris, S. (2013). *Digital Design and Computer Architecture*. Morgan Kaufmann.  
 3. IEEE Standard 91-1984: *Graphic Symbols for Logic Functions*.  
 4. Hayes, J. (1993). *Introduction to Digital Logic Design*. Addison-Wesley.  
+5. Ferry A.S, *Gerbang Logika dalam bahasa C*,<https://github.com/ferryastika/dasar-sistem-komputasi
 
 ```markdown
 **Kesimpulan**:  
